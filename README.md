@@ -157,16 +157,16 @@
 
 ## 4. 11번가 뷰티 AI 검색 전략 도식화 (MD's Schematic View)
 
-mermaid
+```mermaid
 graph TD
     %% Input Data Section
-    subgraph " [INPUT DATA 자산] "
+    subgraph INPUT [INPUT DATA 자산]
     A1[고객 정밀 피부 프로필<br/>26만 명: 타입/고민/톤] -->|데이터 연동| C(GEO 추천/검색 엔진)
     A2[28개 브랜드 AI 카탈로그<br/>정형/비정형 속성/성분] -->|데이터 연동| C
     end
 
     %% Process Section (Mobile UI)
-    subgraph " [PROCESS: 모바일 검색창 UX 혁신] "
+    subgraph PROCESS [PROCESS: 모바일 검색창 UX 혁신]
     C -->|Zero-Query| D1[① 맞춤형 퀵보드<br/>피부 매칭 상품 자동 노출]
     C -->|스마트 자동완성| D2[② 대화형 맞춤 검색어<br/>고민기반 가이드 & Q&A]
     C -->|Single Feed| D3[③ 통합 검색 결과<br/>상품 + 찐리뷰 + 뷰티TALK]
@@ -174,7 +174,7 @@ graph TD
     end
 
     %% Output Value Section
-    subgraph " [OUTPUT: 비즈니스 가치 창출] "
+    subgraph OUTPUT [OUTPUT: 비즈니스 가치 창출]
     D1 & D2 & D3 & D4 --> E1[고객 Value]
     D1 & D2 & D3 & D4 --> E2[플랫폼 Value]
     D1 & D2 & D3 & D4 --> E3[셀러/브랜드 Value]
@@ -196,4 +196,7 @@ graph TD
     class D1,D2,D3,D4 process;
     class E1,E2,E3,F1,F2,F3 output;
     class G goal;
+```
+
+
 
