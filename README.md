@@ -157,7 +157,7 @@
 
 ## 4. 11번가 뷰티 AI 검색 전략 도식화 (MD's Schematic View)
 
-```mermaid
+mermaid
 graph TD
     %% Input Data Section
     subgraph " [INPUT DATA 자산] "
@@ -196,4 +196,4 @@ graph TD
     class D1,D2,D3,D4 process;
     class E1,E2,E3,F1,F2,F3 output;
     class G goal;
-```
+
